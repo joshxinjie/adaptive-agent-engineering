@@ -7,4 +7,5 @@ Design proposal for a portable, evidence-driven multi-agent engineering workflow
 - [Evaluation and cloud MVP](docs/EVALUATION.md)
 - [Security and publication](docs/SECURITY.md)
 - [Deferred hybrid design and activation](docs/HYBRID.md)
+
 License: Apache-2.0.

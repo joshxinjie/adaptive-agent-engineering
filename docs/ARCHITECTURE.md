@@ -12,4 +12,5 @@ Keep the independent review harness separate from this project. Consume its outp
 4. Selective matched trials only when an important decision could change; use bounded subscription sessions, not additional CI experiments. Measure total retries, quota and owner reading/intervention effort.
 5. Autonomous dispatch deferred until supported interfaces, benefit, atomic ownership, idempotency and approval are demonstrated. Contextual bandits are research-only until sufficient overlap, volume, stationarity and decision-specific power/precision justify them.
 6. Local deployment documentation only; no speculative adapters, workers or service provisioning until explicit activation after hardware purchase.
+
 Every project adopts explicitly, independently and reversibly. The initial advisory pilot should be a low-risk documentation-oriented project, chosen with owner approval. No project identifiers or real metrics belong in this public design. Model families, providers and hardware choices are replaceable; do not bind core policy to a specific vendor.
